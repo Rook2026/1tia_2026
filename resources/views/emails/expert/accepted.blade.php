@@ -1,0 +1,20 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte Approuvé</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px;">
+    <p>Bonjour {{ $expert->firstname }},</p>
+    <p> Félicitations ! Votre compte a été validé avec succès.</p>
+    <p>Vous pouvez désormais accéder à votre espace et profiter pleinement de nos services.</p>
+    <p>👉 <a href="{{ route('expert.login') }}" style="color: #c05600; font-weight: bold;">Connectez-vous ici</a></p>
+    <p>Si vous n'êtes pas à l'origine de cette action, veuillez nous contacter immédiatement.</p>
+    <p>Cordialement,</p>
+    <p>L'équipe first TIA</p>
+</body>
+</html>
+
